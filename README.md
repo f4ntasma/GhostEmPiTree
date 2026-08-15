@@ -34,7 +34,7 @@ Para que el reproductor funcione correctamente en tu sistema, necesitas tener in
  
 - Una vez instalado puedes usar el comando, y listo tendrías el reproductor inciado!
     ```bash
-  gpt
+  gept
   
 # Que lo disfrutes! <3
 - Made by @f4ntasma👻
